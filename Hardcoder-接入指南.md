@@ -2,7 +2,7 @@
 
 
 
-通过 testapp 测试了 Hardcoder 主要接口和效果后（测试方法请见 [Hardcoder Testapp 测试指南](./hardcoder_testapp_test_guide.md)），接下来开发者可以把已有 APP 接入 Hardcoder。
+通过 testapp 测试了 Hardcoder 主要接口和效果后（测试方法请见 [Hardcoder Testapp 测试指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南)），接下来开发者可以把已有 APP 接入 Hardcoder。
 
 
 
@@ -25,7 +25,7 @@
 1. 根目录下运行命令行 `gradlew assembleDebug` 触发子工程  libapp2sys 编译，编译成功后生成 Hardcoder aar， 输出目录为`hardcoder/libapp2sys/build/outputs/aar/libapp2sys-debug.aar`；
 2. 若需要把 aar publish 到本地 maven 库，以便自身项目使用，在根目录下运行命令行 .`/gradlew publishToMavenLocal`，输出 aar 目录为（以Mac为例）： User 目录/.m2/repository/com/tencent/mm/hardcoder/app2sys/。
 
-编译可能遇到的问题见 [Hardcoder Testapp 测试指南](./hardcoder_testapp_test_guide.md)。
+编译可能遇到的问题见 [Hardcoder Testapp 测试指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南)。
 
 
 
@@ -93,7 +93,7 @@ public interface ConnectStatusCallback {
 
 ##### 鉴权 checkPermission
 
-CheckPermission 接口传入厂商名与鉴权值，用于厂商鉴权 APP 是否有权限使用 Hardcoder 功能。目前各厂商鉴权方式不有所区别，具体请见[常见问题](./FAQ.md)1。
+CheckPermission 接口传入厂商名与鉴权值，用于厂商鉴权 APP 是否有权限使用 Hardcoder 功能。目前各厂商鉴权方式不有所区别，具体请见[常见问题](https://github.com/Tencent/Hardcoder/wiki/FAQ)1。
 
 CheckPermission 必须在 initHardCoder 建立 socket 成功后调用。此接口用于传输鉴权值给厂商，对需要验证鉴权值的厂商（比如 OPPO），必须调用 checkPermission 把鉴权值传入才可使用 Hardcoder；对没有实现 checkPermission 接口的厂商，系统对 checkPermission 请求没有 callback，因而后续请求调用不应依赖于 checkPermission 的回调，若厂商不返回 checkPermission callback，应也可以调用请求。
 

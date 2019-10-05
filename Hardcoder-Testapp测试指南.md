@@ -2,7 +2,7 @@
 
 
 
-Hardcoder 项目工程包括两部分，其中 libapp2sys 为客户端、通信以及服务端接口代码，其技术框架介绍请见 [Hardcoder 性能优化框架技术方案](./hardcoder_technology_introduction.md)；另外一部分 testapp 为测试 apk 代码，可快速运行 Hardcoder 并测试 Hardcoder 效果。
+Hardcoder 项目工程包括两部分，其中 libapp2sys 为客户端、通信以及服务端接口代码，其技术框架介绍请见 [Hardcoder 技术方案介绍](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-技术方案介绍)；另外一部分 testapp 为测试 apk 代码，可快速运行 Hardcoder 并测试 Hardcoder 效果。
 
 Testapp 提供了 Hardcoder 中主要接口的调用，通过 testapp 验证 Hardcoder 效果，决定是否接入 Hardcoder。
 
@@ -111,7 +111,7 @@ adb logcat -d | grep oiface
 
 ##### CheckPermission
 
-CheckPermission 用于把鉴权值发送到系统侧验证 APP 是否具有使用 Hardcoder 的权限。不同厂商对 checkPermission 的实现不一样，具体请参见[常见问题](./FAQ.md)中 1。
+CheckPermission 用于把鉴权值发送到系统侧验证 APP 是否具有使用 Hardcoder 的权限。不同厂商对 checkPermission 的实现不一样，具体请参见[常见问题](https://github.com/Tencent/Hardcoder/wiki/FAQ)中 1。
 
 对需要鉴权的厂商，必须调用 checkPermission 接口把鉴权值传入才可使用 Hardcoder；对没有实现 checkPermission 接口的厂商，系统不会有对应 callback，因而后续请求调用不应依赖于 checkPermission 的回调。
 

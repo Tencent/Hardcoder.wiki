@@ -28,7 +28,7 @@
 
 4. ### Hardcoder 覆盖了哪些机型，开发者需要做适配吗？
 
-   目前 OPPO、vivo、华为、小米、三星、魅族等主流手机厂商已支持 Hardcoder，覆盖 4.6+ 亿设备量。调用 initHardcoder 接口创建 socket 连接时可判断该手机是否支持 Hardcoder，若不支持，会设置标志位，后续所有请求调用会被拦截，确保不影响在不支持 Hardcoder 机型上的性能。开发者无需再做适配。
+   目前 OPPO、vivo、华为、小米、三星、魅族等主流手机厂商已支持 Hardcoder，覆盖 4.6 亿+ 设备量。调用 initHardcoder 接口创建 socket 连接时可判断该手机是否支持 Hardcoder，若不支持，会设置标志位，后续所有请求调用会被拦截，确保不影响在不支持 Hardcoder 机型上的性能。开发者无需再做适配。
 
    
 

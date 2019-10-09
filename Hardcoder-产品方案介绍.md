@@ -108,6 +108,7 @@ Hardcoder 框架有效提升了微信启动、发送视频、小程序启动等�
 3. Hardcoder testapp 测试指南——[https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南)
 4. Hardcoder 接入指南——[https://github.com/Tencent/Hardcoder/wiki/Hardcoder-接入指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-接入指南)
 5. 常见问题——https://github.com/Tencent/Hardcoder/wiki/FAQ
+6. Android API References——https://tencent.github.io/Hardcoder/
 
 
 

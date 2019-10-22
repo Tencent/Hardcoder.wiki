@@ -49,5 +49,6 @@ Hardcoder 遵守 BSD license，详情请见 [LICENSE](https://github.com/Tencent
 
 
 
+如有问题，欢迎加入 Hardcoder QQ 交流群。
 
-
+![qqgroup_qrcode.png](./images/qqgroup_qrcode.png)

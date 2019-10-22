@@ -1,3 +1,5 @@
+
+
 # Hardcoder 常见问题
 
 
@@ -18,7 +20,34 @@
 
    
 
-2. ### Hardcoder 会造成系统资源抢占或者浪费吗？
+2. ### 具体支持 Hardcoder 机型列表
+
+   | 厂商 |                           支持机型                           |
+   | :--: | :----------------------------------------------------------: |
+   | OPPO |                 开放平台申请后 Reno 以上机型                 |
+   | vivo | 旧机型如下列表，新机型包括今年起新出的 X 系列、NEX 系列、IQOO 系列 |
+   | 小米 |                         MIUI 10 以上                         |
+   | 华为 |                 系统版本 9.0 以上大部分机型                  |
+   | 三星 |                        Android P 以上                        |
+
+   
+
+   vivo 旧机型支持列表。
+
+   | 机器   |                             | 版本    |
+   | ------ | --------------------------- | ------- |
+   | PD1836 | vivo X27 Pro                | 1.11.4  |
+   | PD1805 | vivo NEX S                  | 7.8.1   |
+   | PD1821 | vivo NEX 双屏版             | 5.5.7   |
+   | PD1911 | Z5x/Z5x                     | 1.6.1   |
+   | PD1838 | X27 8G+128G版/X27 8G+128G版 | 1.10.8  |
+   | PD1824 | vivo IQOO                   | 1.16.33 |
+   | PD1914 | iQOO Neo                    | 1.5.1   |
+   | PD1829 | vivo X27                    | 1.11.1  |
+
+   
+
+3. ### Hardcoder 会造成系统资源抢占或者浪费吗？
 
    Hardcoder 所有调用只是应用发出的请求，代表应用此时需要资源，但是具体响应取决于系统。比如在系统资源紧张时，系统有可能无法分配相应资源。
 
@@ -38,7 +67,7 @@
 
    
 
-5. ### 场景值需要与厂商协商吗？
+6. ### 场景值需要与厂商协商吗？
 
    场景值由 APP 自行定义，推荐使用 Hardcoder 分类定义，代码在 `HardCoderJNI.java`。
 
@@ -50,4 +79,3 @@
        public final static int APP_SCENE_MULTI_MEDIA_PROCESS = 5;      //多媒体相关业务
        public final static int APP_SCENE_COMMUNICATE = 6;              //APP/服务端通信
        public final static int APP_SCENE_SYSTEM_DEVICE = 7;            //调用系统服务
-   

@@ -6,11 +6,13 @@ Hardcoder 项目工程包括两部分，其中 libapp2sys 为客户端、通信�
 
 Testapp 提供了 Hardcoder 中主要接口的调用，通过 testapp 验证 Hardcoder 效果，决定是否接入 Hardcoder。
 
+若需要测试开发者 APP 效果，可将 APP 包名修改为 testapp 包名`mm.tencent.com.comtencentmmhardcodertest`，即可无需申请接入权限直接在 APP 上测试 Hardcoder 效果。
+
 
 
 ### 测试准备
 
-准备一台已支持 Hardcoder 的测试手机。目前 Hardcoder 已覆盖主流厂商多个机型。可使用 testapp 验证测试机是否支持 Hardcoder，具体方法请见下文测试入口介绍的 initHardCoder 部分。
+准备一台已支持 Hardcoder 的测试手机。目前 Hardcoder 已覆盖主流厂商多个机型，具体支持机型列表请见[常见问题](https://github.com/Tencent/Hardcoder/wiki/FAQ)中 2。可使用 testapp 验证测试机是否支持 Hardcoder，具体方法请见下文测试入口介绍的 initHardCoder 部分。
 
 推荐使用 OPPO（R15 以上机型）进行测试，其 socket name 为 oiface，在系统日志查找 oiface 关键字即可查看系统 Hardcoder 日志。
 

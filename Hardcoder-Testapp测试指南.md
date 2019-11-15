@@ -70,9 +70,62 @@ Testapp 提供了 Hardcoder 中主要接口的调用，通过 testapp 验证 Har
    chmod +x protoc
    ```
 
-   
 
-### 主要测试方法介绍
+
+
+### QuickStart
+
+QuickStart 页面演示了两个用例，打开 webview 以及复杂运算。
+
+
+
+##### InitHardcoder
+
+Testapp 启动后首先点击 initHardcoder 按钮，回调成功后会直接显示 Success。程序会自动在 init 成功后请求 checkPermission 传入鉴权值，由于目前只有部分厂商需要鉴权，其他厂商可能没有实现这个接口而没有回调，所以不需要依赖 checkPermission 回调进行下一步操作。
+
+
+
+##### 用例1：打开webview
+
+QuickStart 中打开 webview 每次都启动一个位于新进程的 Activity，在新进程中启动 webview，这样设计是为了避免两次打开 webview 有缓存导致差异。另外，由于启动的是新进程，正常提频绑核操作应该是新进程启动后在新进程中 initHardcoder 再调用，考虑到新建进程也是一个消耗资源的操作，QuickStart 中只在原进程中提高频率，没有请求绑核操作。
+
+###### Open Webview
+
+不使用 Hardcoder，在新进程中打开 webview，统计 startActivity 开始到 webview 打开后 onPageFinished 回调的耗时。
+
+###### Open Webview with Hardcoder
+
+使用 Hardcoder，在新进程中打开 webview，统计 startActivity 开始到 webview 打开后 onPageFinished 回调的耗时。
+
+###### Auto Test Open Webview
+
+自动运行 10 次不使用 Hardcoder 的耗时和 10 次使用 Hardcoder 的耗时。为了减少网速的影响，相邻的两次测试分别为使用 Hardcoder 与不使用 Hardcoder，并且在结果中会去掉大于平均值 30% 的测试数据，在剩下的数据中取平均值作为本组测试结果。另外，每次测试间会停顿一段时间，待 CPU 频率趋向稳定再进行下一次测试。
+
+
+
+##### 用例 2：复杂运算
+
+执行一个比较复杂的运算。
+
+###### Arithmetic test
+
+不使用 Hardcoder 执行运算。
+
+###### Arithmetic test with Hardcoder
+
+使用 Hardcoder 执行运算。
+
+###### Auto Test Arithmetic
+
+不使用 Hardcoder 连续执行十次运算，再使用 Hardcoder 连续执行十次运算，取数据平均值作为结果。两次测试间会停顿一段时间，待 CPU 频率趋向稳定再进行下一次测试。
+
+
+
+### 更多 API 介绍
+
+Testapp 的 QuickStart 页的最后， Test More APIs 演示了更多 Hardcoder 的接口。
+
+
 
 ##### Hardcoder开关
 
@@ -237,7 +290,7 @@ Testapp 中运行一个 pitest 较复杂运算任务，对比是否执行 reques
 
 
 
-RequestUnify 同时请求了 **cpu 提频**和**绑核**两个操作。
+RequestUnify 同时请求了 **CPU 提频**和**绑核**两个操作。
 
 关闭 Hardcoder 状态下，任务开始执行前只打开了小核，并没有打开大核；任务开始执行后，打开了一部分大核，但是并没有全部打开。
 

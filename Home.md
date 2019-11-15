@@ -18,7 +18,7 @@ Hardcoder 在微信的启动、发送视频、小程序启动等重度场景平�
 
 1. 通过 [Hardcoder 产品方案介绍](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-产品方案介绍)，了解 Hardcoder；
 2. 通过 [Hardcoder 技术方案介绍](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-技术方案介绍)，了解 Hardcoder 实现原理以及框架；
-3. 使用工程自带 testapp 快速使用 Hardcoder 并验证效果，具体请见 [Hardcoder Testapp 测试指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南)；
+3. 使用工程自带 testapp 快速使用 Hardcoder 并验证效果，具体请见 [Hardcoder Testapp 测试指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Testapp测试指南) 和 [Hardcoder Benchmark](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Benchmark)；
 4. APP 接入 Hardcoder，具体请参见 [Hardcoder 接入指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-接入指南)：
    1. 下载 Hardcoder 工程编译 aar；
    2. 项目 `build.gradle ` 引入 Hardcoder aar； 
@@ -40,6 +40,7 @@ Hardcoder 在微信的启动、发送视频、小程序启动等重度场景平�
 4.  Hardcoder 接入指南——[https://github.com/Tencent/Hardcoder/wiki/Hardcoder-接入指南](https://github.com/Tencent/Hardcoder/wiki/Hardcoder-接入指南)
 5. 常见问题——https://github.com/Tencent/Hardcoder/wiki/FAQ
 6. Android API References——https://tencent.github.io/Hardcoder/
+7. Benchmark——https://github.com/Tencent/Hardcoder/wiki/Hardcoder-Benchmark
 
 
 

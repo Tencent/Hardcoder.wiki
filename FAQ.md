@@ -15,6 +15,7 @@
    | 小米 |          |          |    √     | APP 接入后根据 APP 测试数据判定是否开放权限，邮件联系：guyunjian@xiaomi.com，liucai@xiaomi.com |
    | 华为 |    √     |          |          |                                                              |
    | 三星 |    √     |          |          |                                                              |
+   | 魅族 |          |          |    √     | 申请邮箱：hc_support@meizu.com                               |
 
    厂商列表会随着业务的发展持续更新。
 
@@ -29,6 +30,7 @@
    | 小米 |            MIUI 10 部分支持，MIUI 11以上全部支持             |
    | 华为 |               系统版本 EMUI 9.0 以上大部分机型               |
    | 三星 |                        Android P 以上                        |
+   | 魅族 |                           全量支持                           |
 
    
 

@@ -11,7 +11,7 @@
    | 厂商 | 无需注册 | 自助注册 | 需要申请 | 申请方式                                                     |
    | :--: | :------: | :------: | :------: | ------------------------------------------------------------ |
    | OPPO |          |    √     |          | OPPO 开放平台官网 https://open.oppomobile.com/wiki/doc#id=10355 注册获取 APP 授权码，通过 checkPermission 接口传入 |
-   | vivo |          |          |    √     | 未来会搭建开放平台，目前需要通过商务渠道 open@vivo.com 获得vivo认证。 |
+   | vivo |          |          |    √     | APP 接入后根据 APP 测试数据判定是否开放权限，邮件联系：yindeyi@vivo.com |
    | 小米 |          |          |    √     | APP 接入后根据 APP 测试数据判定是否开放权限，邮件联系：guyunjian@xiaomi.com，liucai@xiaomi.com |
    | 华为 |    √     |          |          |                                                              |
    | 三星 |    √     |          |          |                                                              |

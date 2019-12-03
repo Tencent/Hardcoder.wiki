@@ -29,7 +29,7 @@
    | vivo | 旧机型如下列表，新机型包括 2019 年起新出的 X 系列、NEX 系列、IQOO 系列 |
    | 小米 |            MIUI 10 部分支持，MIUI 11以上全部支持             |
    | 华为 |               系统版本 EMUI 9.0 以上大部分机型               |
-   | 三星 |                        Android P 以上                        |
+   | 三星 |    Android Q 及以上所有机型，Android P 部分机型（见下表）    |
    | 魅族 |                           全量支持                           |
 
    
@@ -71,6 +71,23 @@
    | 红米Note7Pro       | 19.3.15 以上   | V10.3.9.0 以上   |
    | 红米Note7          | 19.2.21 以上   | V10.3.3.0 以上   |
 
+   三星 Android P 版本支持机型列表（Android Q 及以上全部支持）
+
+   |              | 型号     |
+   | ------------ | -------- |
+   | 三星 A30     | SM-A3050 |
+   | 三星 A50s    | SM-A5070 |
+   | 三星 A60     | SM-A6050 |
+   | 三星 A70     | SM-A7050 |
+   | 三星 A80     | SM-A8050 |
+   | 三星 A8s     | SM-G8870 |
+   | 三星 A90s    | SM-A9080 |
+   | 三星 A9 Star | SM-G8850 |
+   | 三星 M30s    | SM-M3070 |
+   | 三星 Note10+ | SM-N9760 |
+   | 三星 W2018   | SM-W2018 |
+   | 三星 W2019   | SM-W2019 |
+
    
 
 3. ### Hardcoder 会造成系统资源抢占或者浪费吗？
@@ -105,7 +122,7 @@
        public final static int APP_SCENE_MULTI_MEDIA_PROCESS = 5;      //多媒体相关业务
        public final static int APP_SCENE_COMMUNICATE = 6;              //APP/服务端通信
        public final static int APP_SCENE_SYSTEM_DEVICE = 7;            //调用系统服务
-   
+
 7. ### 其他注意事项
 
    - 目前华为手机限制了一个 APP 不能超过三个连接，即不能超过三个进程同时请求 Hardcoder。后续华为侧会修改此限制，但需要更新 ROM。

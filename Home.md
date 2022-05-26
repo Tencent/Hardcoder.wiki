@@ -50,6 +50,12 @@ Hardcoder 遵守 BSD license，详情请见 [LICENSE](https://github.com/Tencent
 
 
 
+## 个人信息保护规则
+
+https://support.weixin.qq.com/cgi-bin/mmsupportacctnodeweb-bin/pages/kGLpLlCX1Vkskw7U
+
+
+
 如有问题，欢迎加入 Hardcoder QQ 交流群。
 
 ![qqgroup_qrcode.png](./images/qqgroup_qrcode.png)
